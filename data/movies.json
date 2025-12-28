@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Interstellar",
+    "genre": "Adventure, Drama, Sci-Fi",
+    "rating": 8.7,
+    "year": 2014
+  },
+  {
+    "title": "Bahubali",
+    "year": "2008",
+    "genre": "Drama",
+    "director": "N/A",
+    "rating": "7.9"
+  },
+  {
+    "title": "Addhuri",
+    "year": "2012",
+    "genre": "Romance",
+    "director": "A.P. Arjun",
+    "rating": "6.6"
+  }
+]
